@@ -268,7 +268,7 @@
 
   :config
   (setq ef-themes-italic-constructs t)
-  (setq ef-themes-bold-constructs t)
+  (setq ef-themes-bold-constructs nil)
   ;; (set-face-underline 'ef-themes-underline-warning '(:style line :color "#c0b000"))
   ;; (set-face-underline 'ef-themes-underline-error '(:style line :color "#df2f2f"))
   ;; (set-face-underline 'ef-themes-underline-info '(:style line :color "#22b022"))
@@ -487,7 +487,8 @@
 ;; (load-theme 'kaolin-valley-dark t)
 
 (require 'ef-themes)
-(load-theme 'ef-melissa-light t)
+;; (load-theme 'ef-melissa-light t)
+(load-theme 'ef-spring t)
 
 ;; (load-theme 'batppuccin-latte t)
 ;; (load-theme 'modus-operandi t)
